@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestor de Tarefas</title>
+    <link rel="stylesheet" href="Projetofinal.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img
+          src="assets/image.png"
+          alt="Ícone do Gestor de Tarefas"
+          class="brand-logo"
+        />
+        <h1>Gestor de Tarefas</h1>
+      </div>
+
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="#tarefas">Tarefas</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="tarefas">
+        <div>
+          <h2>As minhas tarefas</h2>
+          <button
+            id="btnAdicionar"
+            type="button"
+            aria-label="Adicionar nova tarefa"
+          >
+            +
+          </button>
+        </div>
+
+        <form id="formTarefa" class="hidden">
+          <fieldset>
+            <legend>Nova tarefa</legend>
+
+            <div>
+              <label for="titulo">Título da tarefa</label>
+              <input
+                type="text"
+                id="titulo"
+                name="titulo"
+                placeholder="Ex.: Estudar JavaScript"
+                required
+              />
+            </div>
+            <div>
+              <label for="descricao">Descrição</label>
+              <textarea
+                id="descricao"
+                name="descricao"
+                placeholder="Descreve a tarefa"
+                rows="4"
+              ></textarea>
+            </div>
+
+            <div>
+              <label for="categoria">Categoria</label>
+              <select id="categoria" name="categoria" required>
+                <option value="">Seleciona uma categoria</option>
+                <option value="estudo">Estudo</option>
+                <option value="trabalho">Trabalho</option>
+                <option value="pessoal">Pessoal</option>
+              </select>
+            </div>
+
+            <div>
+              <button type="submit">Guardar tarefa</button>
+            </div>
+          </fieldset>
+        </form>
+
+        <section aria-labelledby="lista-tarefas">
+          <h3 id="lista-tarefas">Lista de tarefas</h3>
+        </section>
+      </section>
+    </main>
+
+    <footer>
+      <p>Gestor de Tarefas</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
